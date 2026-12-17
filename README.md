@@ -69,6 +69,7 @@ La maquette du site a été entièrement conçue sur Figma avant l'intégration 
 
 ## 📁 Structure du projet
 
+```text
 Booki/
 │
 ├── index.html # Page d'accueil
@@ -85,7 +86,7 @@ Booki/
 │
 ├── README.md # Ce fichier
 └── Maquettes-Booki.png # Maquette Figma
-
+```
 
 ---
 
